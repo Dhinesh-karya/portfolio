@@ -1,0 +1,286 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+/* Body */
+
+body{
+    background:linear-gradient(135deg,#F8FAFC,#E2E8F0,#CBD5E1);
+    color:#1E293B;
+}
+
+/* Header */
+
+header{
+    text-align:center;
+    padding:80px 20px;
+    background-image:
+    linear-gradient(
+        rgba(15,23,42,0.75),
+        rgba(15,23,42,0.75)
+    ),
+    url("./images/5652027.png");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    color:white;
+    box-shadow:0 8px 20px rgba(0,0,0,0.25);
+}
+
+h1{
+    font-size:50px;
+    color:#FACC15;
+    letter-spacing:2px;
+}
+
+#name{
+    margin-top:15px;
+    font-size:34px;
+    color:white;
+}
+
+.subtitle{
+    margin-top:10px;
+    font-size:18px;
+    color:#DBEAFE;
+}
+
+/* Resume Button */
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 28px;
+    background:#FACC15;
+    color:#1E3A8A;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:white;
+    color:#1E3A8A;
+    transform:translateY(-4px);
+}
+
+/* Navigation */
+
+nav{
+    position:sticky;
+    top:0;
+    background:#0F172A;
+    z-index:1000;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav ul li a{
+    display:block;
+    color:blue;
+    text-decoration:none;
+    padding:18px 25px;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    background:#FACC15;
+    color:#0F172A;
+}
+
+/* Sections */
+
+section{
+    width:90%;
+    margin:35px auto;
+    padding:30px;
+    border-radius:18px;
+    background:white;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+section:hover{
+    transform:translateY(-6px);
+}
+
+h2{
+    color:#1E3A8A;
+    margin-bottom:20px;
+    border-left:5px solid #FACC15;
+    padding-left:12px;
+}
+
+h3{
+    margin-top:15px;
+    color:#2563EB;
+}
+
+p{
+    line-height:1.8;
+    color:#475569;
+}
+
+/* Education Table */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th{
+    background:#1E3A8A;
+    color:white;
+    padding:15px;
+}
+
+td{
+    padding:15px;
+    text-align:center;
+    color:#334155;
+}
+
+tr:nth-child(even){
+    background:#F8FAFC;
+}
+
+tr:hover{
+    background:#E0F2FE;
+}
+
+/* Projects & Skills */
+
+.container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+#projects,
+#technical{
+    background:#F8FAFC;
+    padding:20px;
+    border-radius:15px;
+}
+
+/* Lists */
+
+ul{
+    list-style:none;
+}
+
+ul li{
+    margin:12px 0;
+    padding:12px;
+    background:#EFF6FF;
+    border-left:5px solid #2563EB;
+    border-radius:8px;
+    color:#334155;
+    transition:.3s;
+}
+
+ul li:hover{
+    background:#DBEAFE;
+    transform:translateX(8px);
+}
+
+/* Contact */
+
+#contact p{
+    margin:15px 0;
+}
+
+#contact i{
+    color:#1E3A8A;
+    margin-right:10px;
+}
+
+#contact a{
+    color:#2563EB;
+    text-decoration:none;
+}
+
+#contact a:hover{
+    color:#F59E0B;
+}
+
+/* Footer */
+
+footer{
+    background:#0F172A;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#E2E8F0;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#2563EB;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#1E40AF;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.container{
+    grid-template-columns:1fr;
+}
+
+nav ul{
+    flex-direction:column;
+}
+
+table{
+    display:block;
+    overflow-x:auto;
+}
+
+h1{
+    font-size:36px;
+}
+
+#name{
+    font-size:28px;
+}
+
+.subtitle{
+    font-size:16px;
+}
+
+section{
+    padding:20px;
+}
+
+}
